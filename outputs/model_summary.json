@@ -1,0 +1,44 @@
+{
+  "best_model": "AdaBoost",
+  "best_params": {
+    "learning_rate": 1.0,
+    "n_estimators": 200
+  },
+  "test_metrics": {
+    "Model": "AdaBoost",
+    "Accuracy": 0.7508871540099361,
+    "Precision": 0.5203539823008849,
+    "Recall": 0.786096256684492,
+    "F1-Score": 0.6261980830670927,
+    "ROC-AUC": 0.8361117569557467
+  },
+  "n_features_selected": 19,
+  "selected_features": [
+    "gender",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "OnlineSecurity",
+    "TechSupport",
+    "PaperlessBilling",
+    "MonthlyCharges",
+    "TotalCharges",
+    "num_addon_services",
+    "avg_charge_per_tenure",
+    "charge_deviation",
+    "is_new_customer",
+    "total_services",
+    "is_month_to_month",
+    "is_electronic_check",
+    "InternetService_Fiber optic",
+    "Contract_Two year",
+    "PaymentMethod_Electronic check"
+  ],
+  "top_5_importances": {
+    "tenure": 0.1021,
+    "MonthlyCharges": 0.0941,
+    "avg_charge_per_tenure": 0.0938,
+    "TotalCharges": 0.092,
+    "is_month_to_month": 0.0726
+  }
+}
